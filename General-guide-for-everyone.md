@@ -18,7 +18,7 @@ user: pi
 password: raspberry
 ```
 
-![](https://imgur.com/a/kFKfFUp)
+![](https://i.imgur.com/zsSjH0q.png)
 
 ## Making changes
 
@@ -26,7 +26,7 @@ password: raspberry
 
 For your challenges, you will need to make changes to the `mycode.py` file using WinSCP
 
-![](https://imgur.com/a/KacCSnV) 
+![](https://i.imgur.com/nvRrB1o.png) 
 
 Connect to the Pi using the same credentials you used for Putty.
 
