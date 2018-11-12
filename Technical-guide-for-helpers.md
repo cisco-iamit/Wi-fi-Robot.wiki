@@ -30,12 +30,24 @@ What can go wrong and how to fix it:
 
 Task 1: Go forward and stop on an obstacle 
 
-Task 2: Turn based on 
+Hint 1: Can you make the robot go forward indefinitely? (Press CTRL+C to cancel) 
+Hint 2: Can you detect when there is something in front of the front sensor?
+Hint 3: Can you use an IF statement to put Hint 1 and Hint 2 together?
+
+Task 2: Turn based on obstacle
+
+Hint 1: Can you get readings from the left and right sensor?
+Hint 2: Can you make the robot turn left or right indefinitely?
+Hint 3: Can you something you learnt for Task 1?
 
 Task 3: Drive autonomously 
 
+Hint 1: Float the idea of an ELIF statement block to them
+Hint 2: Walk through the logic of how you'd set this up
+
 Task 4: Follow a wall
 
+Same hints as Task 3 and 4.
 
 ### Solutions
 
