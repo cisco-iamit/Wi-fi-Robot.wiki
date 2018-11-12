@@ -18,8 +18,22 @@ user: pi
 password: raspberry
 ```
 
+![](https://imgur.com/a/kFKfFUp)
+
+## Making changes
+
+### Editing your file 
+
+For your challenges, you will need to make changes to the `mycode.py` file using WinSCP
+
+![](https://imgur.com/a/KacCSnV) 
+
+Connect to the Pi using the same credentials you used for Putty.
+
+Find and edit the `mycode.py` file which can be found in `Wi-Fi-Robot > webserver > mycode.py ` to make changes to the code!
+
 ### Running your program
-Once Putty connects to the Pi over SSH, we can now call the code to execute.
+Once Putty connects to the Pi over SSH, we can now call the code to execute. 
 
 ```shell
 cd Wi-Fi-Robot
@@ -27,13 +41,7 @@ cd webserver
 python3 mycode.py
 ```
 
-## Making changes
-
-### Editing your file 
-
-For your challenges, you will need to make changes to the `mycode.py` file.
-
-Open this up with WinSCP and edit the `mycode.py` file which can be found in `Wi-Fi-Robot > webserver > mycode.py `
+Edit `mycode.py` with WinSCP to make changes!. 
 
 ## Robot Commands
 
