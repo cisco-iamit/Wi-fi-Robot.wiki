@@ -52,6 +52,8 @@ robot.stop() # Stop
 ```
 ### Sensors
 
+Remember that a value of **0** from the sensors means that **something is in front of it**
+and a value of **1** from the sensors means that **nothing is in front it**
 ```python 
 left_sensor_val = robot.sensors.read_left_sensor() # Get left sensor reading
 front_sensor_val = robot.sensors.read_front_sensor() # Get front sensor reading
@@ -62,7 +64,6 @@ if left_sensor_val == 0:
 else:
     print("Nothing is in front of the left sensor")
 ```
-
 
 
 
