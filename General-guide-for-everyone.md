@@ -48,6 +48,8 @@ robot.left() # Turn Left
 
 robot.right() # Turn Right
 
+robot.backward() # Go back 
+
 robot.stop() # Stop
 ```
 ### Sensors
