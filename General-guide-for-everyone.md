@@ -36,7 +36,7 @@ Find and edit the `mycode.py` file which can be found in `Wi-Fi-Robot > webserve
 Once Putty connects to the Pi over SSH, we can now call the code to execute, **by typing this in Putty.  **
 
 ```shell
-cd Wi-Fi-Robot
+cd Wi-fi-Robot
 cd webserver
 python3 mycode.py
 ```
