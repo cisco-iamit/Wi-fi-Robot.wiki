@@ -33,10 +33,10 @@ Connect to the Pi using the same credentials you used for Putty.
 Find and edit the `mycode.py` file which can be found in `Wi-Fi-Robot > webserver > mycode.py ` to make changes to the code!
 
 ### Running your program
-Once Putty connects to the Pi over SSH, we can now call the code to execute. 
+Once Putty connects to the Pi over SSH, we can now call the code to execute, **by typing this in Putty.  **
 
 ```shell
-cd Wi-fi-Robot
+cd Wi-Fi-Robot
 cd webserver
 python3 mycode.py
 ```
@@ -45,7 +45,7 @@ Edit `mycode.py` with WinSCP to make changes!.
 
 ## Robot Commands
 
-Here's a cheat sheet if you are unsure what the robot can do
+Here's a cheat sheet if you are unsure what the robot can do, **use this in your Python code!**
 
 ### Movement
 
@@ -66,8 +66,6 @@ Remember that a value of **0** from the sensors means that **something is in fro
 and a value of **1** from the sensors means that **nothing is in front it**
 ```python 
 left_sensor_val = robot.sensors.read_left_sensor() # Get left sensor reading
-front_sensor_val = robot.sensors.read_front_sensor() # Get front sensor reading
-right_sensor_val = robot.sensors.read_right_sensor() # Get right sensor reading
 
 if left_sensor_val == 0:
     print("Something is in front of the left sensor") 
