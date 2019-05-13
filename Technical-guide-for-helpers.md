@@ -4,7 +4,7 @@ Please refer to the general purpose guide for connecting to the PI, making chang
 
 **How to check if the robot is working correctly**
 
-1) Ensure that the laptop is connected to the Pi's network and you have connected to it over SSH with Putty.
+1) Ensure that the laptop is connected to the Pi's wifi network and you have connected to it over SSH with the Application Putty.
 2) In Putty type:
 ```shell
 cd Wi-Fi-Robot/webserver
